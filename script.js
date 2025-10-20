@@ -55,7 +55,7 @@ function playBackgroundMusic() {
     .play()
     .then(() => {
       // Nếu phát thành công, tăng âm lượng lên mức mong muốn
-      backgroundMusic.volume = 0.7;
+      backgroundMusic.volume = 1.4;
     })
     .catch((e) => console.error("Không phát được nhạc nền:", e));
 }
@@ -83,3 +83,4 @@ window.addEventListener("beforeunload", () => {
   backgroundMusic.pause(); // 🌟 Dừng nhạc lời chúc đã ghép
   compiledWishes.pause();
 });
+
